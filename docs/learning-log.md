@@ -28,6 +28,8 @@ How to write an entry:
 - **HTTP methods and status codes:** GET reads, POST creates, PUT updates and DELETE removes. 200 means OK, 201 created, 400 bad request, 401 not logged in, 404 not found and 500 server error.
 - **Why `.gitkeep`:** Git does not track empty folders, so an empty placeholder file keeps them in the repository.
 - **Why `.gitignore` matters:** it stops secrets such as `.env` files, and generated folders such as `node_modules` and `target`, from being uploaded to GitHub.
+- **Docker basics:** an image is a read-only package (like a recipe) and a container is a running copy of it (like the dish). Images are downloaded from Docker Hub, and Docker Desktop runs the Docker engine on Windows.
+- **How `docker run` works:** the Docker client sends my command to the Docker daemon, the daemon pulls the image if it isn't on my laptop yet, creates a container from it and sends the output back to my terminal.
 - **LTS versions:** Long-Term Support releases like Java 21 get updates for years, so companies and hosting platforms use them. Short-term releases like Java 24 lose support after about six months.
 
 ### Problems I faced and how I solved them
@@ -36,18 +38,10 @@ How to write an entry:
 - **Problem:** GitHub showed a banner for a new GitHub Copilot desktop app, and I wasn't sure if I needed it.
   **Solution:** I decided not to use it for now. An AI agent that writes code for me would get in the way of learning. I will use Copilot only to explain code and errors.
 - **Problem:** `docker run hello-world` failed with "failed to connect to the docker API".
-  **Solution:** *(to fill in)* The Docker engine was not running. Open Docker Desktop, wait for "Engine running", then try again.
-
-### Still to do in Phase 0
-- [ ] Start Docker Desktop and run `docker run hello-world` successfully
-- [ ] Apply for the GitHub Student Developer Pack
-- [ ] Apply for Azure for Students
-- [ ] Install Postman and DBeaver
-- [ ] Make the first commit and push
-- [ ] Create the GitHub Project board with Phase 1 issues
-- [ ] Merge my first pull request
+  **Solution:** The Docker engine (the daemon inside Docker Desktop) was not running, so the `docker` command had nothing to connect to. I opened Docker Desktop, waited for "Engine running", and `docker run hello-world` printed "Hello from Docker!".
 
 ### Links
 - [GitHub Skills](https://skills.github.com)
 - [Conventional Commits](https://www.conventionalcommits.org)
 - [Eclipse Temurin (Java 21)](https://adoptium.net)
+- [Docker Get Started](https://docs.docker.com/get-started/)
