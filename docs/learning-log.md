@@ -45,3 +45,30 @@ How to write an entry:
 - [Conventional Commits](https://www.conventionalcommits.org)
 - [Eclipse Temurin (Java 21)](https://adoptium.net)
 - [Docker Get Started](https://docs.docker.com/get-started/)
+
+---
+
+## Phase 1: Planning and Design (Week 2, in progress)
+
+### What I built
+- Interviewed the owner of an indoor stadium and wrote up the [field research](research/field-research.md), along with the [interview notes](research/interview-notes.md).
+- Wrote 30 [user stories](requirements/user-stories.md) for the MVP, grouped into 9 epics, with acceptance criteria for every Must and Should story.
+
+### What I learned
+- **User stories:** a user story describes a feature from the user's point of view: *As a [role], I want [goal], so that [reason].* The "so that" part explains why the feature matters, which keeps me focused on real problems rather than features for their own sake.
+- **Acceptance criteria:** these are the conditions a story must meet to count as done, written as *Given [situation], When [action], Then [result].* They make a story testable. Later, each criterion can become an automated test.
+- **MoSCoW prioritisation:** sort features into **M**ust have, **S**hould have, **C**ould have and **W**on't have (for now). My MVP has 21 Must stories, 8 Should and 1 Could, and the "Not in the MVP" list keeps the scope under control.
+- **Linking stories to research:** each story traces back to a real problem from the interview: no-shows, phone-only booking, or having no digital record. For example, "Add a phone booking" (US-19) exists because customers are used to calling.
+- **Epics:** an epic is a group of related stories, such as Booking or Payments. Epics make a long list of stories easier to plan and to track on the project board.
+- **GitHub Flow:** for a solo project, short-lived branches merged into `main` through pull requests are enough. A separate `develop` branch adds extra steps without any benefit here.
+
+### Problems I faced and how I solved them
+- **Problem:** I only had time for one owner interview, which felt like too little research.
+  **Solution:** I documented only what I really learned and added desk research from published sources. I listed the rest as assumptions to check in follow-up interviews. Being honest about the limits is more professional than inventing data.
+- **Problem:** I wasn't sure whether I needed a `develop` branch as well as `main`.
+  **Solution:** I chose GitHub Flow. Each task gets its own branch, and the pull request description includes "Closes #N" so the issue closes automatically when the PR is merged.
+
+### Links
+- [User stories, Atlassian](https://www.atlassian.com/agile/project-management/user-stories)
+- [MoSCoW method](https://en.wikipedia.org/wiki/MoSCoW_method)
+- [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow)
