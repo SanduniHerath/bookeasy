@@ -1,0 +1,191 @@
+// BookEasy database design (MVP: indoor sports courts)
+// Source for the ERD. View or edit it at https://dbdiagram.io
+// Status columns are VARCHAR with CHECK constraints; the allowed values are in each column's note.
+
+Project bookeasy {
+  database_type: 'PostgreSQL'
+  Note: 'Generic "resource + time slot" booking model. Courts are the MVP; salons, clinics and vehicle service reuse the same tables.'
+}
+
+// ---------- Accounts ----------
+
+Table users {
+  id uuid [pk, default: `gen_random_uuid()`]
+  full_name varchar(100) [not null]
+  email varchar(255) [not null, unique]
+  phone varchar(20)
+  password_hash varchar(255) [not null]
+  role varchar(20) [not null, note: 'CUSTOMER | OWNER | ADMIN']
+  preferred_language varchar(5) [not null, default: 'en', note: 'en | si | ta']
+  created_at timestamptz [not null, default: `now()`]
+  updated_at timestamptz [not null, default: `now()`]
+
+  Note: 'People who log in. Guests who book without an account are stored in customers, not here. (US-01, US-02, US-14)'
+}
+
+// ---------- Business setup ----------
+
+Table business_types {
+  id uuid [pk, default: `gen_random_uuid()`]
+  code varchar(30) [not null, unique, note: 'COURTS in the MVP; SALON, CLINIC, VEHICLE_SERVICE later']
+  name varchar(100) [not null]
+
+  Note: 'Lookup table, so a new business type is a new row rather than a code change.'
+}
+
+Table businesses {
+  id uuid [pk, default: `gen_random_uuid()`]
+  owner_id uuid [not null, ref: > users.id]
+  business_type_id uuid [not null, ref: > business_types.id]
+  name varchar(100) [not null]
+  slug varchar(100) [not null, unique, note: 'Used in the booking link, e.g. bookeasy.app/galaxy-futsal']
+  description text
+  address varchar(255) [not null]
+  city varchar(100)
+  phone varchar(20) [not null]
+  logo_url varchar(500)
+  status varchar(20) [not null, default: 'PENDING', note: 'PENDING | APPROVED | REJECTED']
+  rejection_reason text
+  slot_length_minutes int [not null, default: 60]
+  cancellation_cutoff_hours int [not null, default: 6]
+  deposit_type varchar(10) [not null, default: 'NONE', note: 'NONE | FIXED | PERCENT']
+  deposit_value numeric(10,2) [note: 'LKR amount for FIXED, 0-100 for PERCENT']
+  refund_policy text
+  created_at timestamptz [not null, default: `now()`]
+  updated_at timestamptz [not null, default: `now()`]
+
+  Note: 'One owner can have many businesses. (US-03, US-04, US-06, US-13, US-25, US-28)'
+}
+
+Table opening_hours {
+  id uuid [pk, default: `gen_random_uuid()`]
+  business_id uuid [not null, ref: > businesses.id]
+  day_of_week smallint [not null, note: '1 = Monday ... 7 = Sunday (ISO 8601)']
+  open_time time
+  close_time time
+  is_closed boolean [not null, default: false]
+
+  indexes {
+    (business_id, day_of_week) [unique]
+  }
+
+  Note: 'One row per business per day. (US-06)'
+}
+
+// ---------- Resources (courts) ----------
+
+Table resources {
+  id uuid [pk, default: `gen_random_uuid()`]
+  business_id uuid [not null, ref: > businesses.id]
+  name varchar(100) [not null, note: 'e.g. Court 2']
+  attributes jsonb [not null, default: '{}', note: 'Type-specific details, e.g. {"sport": "badminton", "surface": "wooden"}']
+  price_per_hour numeric(10,2) [not null, note: 'LKR']
+  is_active boolean [not null, default: true, note: 'Deactivate instead of deleting, so past bookings are kept']
+  created_at timestamptz [not null, default: `now()`]
+  updated_at timestamptz [not null, default: `now()`]
+
+  Note: 'Anything that can be booked for a time: a court now, a stylist or service bay later. (US-05, US-07)'
+}
+
+// ---------- Customers ----------
+
+Table customers {
+  id uuid [pk, default: `gen_random_uuid()`]
+  business_id uuid [not null, ref: > businesses.id]
+  user_id uuid [ref: > users.id, note: 'Only set when the customer has an account']
+  full_name varchar(100) [not null]
+  phone varchar(20) [not null, note: 'Sri Lankan number, stored as +94XXXXXXXXX']
+  email varchar(255)
+  created_at timestamptz [not null, default: `now()`]
+
+  indexes {
+    (business_id, phone) [unique]
+  }
+
+  Note: 'Each business has its own customer list, including guests and phone bookings. Matching by phone number lets the owner see history and no-show counts. (US-10, US-19, US-21, US-23)'
+}
+
+// ---------- Bookings ----------
+
+Table bookings {
+  id uuid [pk, default: `gen_random_uuid()`]
+  reference varchar(12) [not null, unique, note: 'Shown to the customer, e.g. BE-7K2Q9']
+  business_id uuid [not null, ref: > businesses.id, note: 'Copied from the resource so every query can filter by business']
+  resource_id uuid [not null, ref: > resources.id]
+  customer_id uuid [not null, ref: > customers.id]
+  created_by uuid [ref: > users.id, note: 'The owner for phone bookings, or the logged-in customer; null for guests']
+  time_range tstzrange [not null, note: 'Start and end of the booking, e.g. [2027-01-08 19:00, 2027-01-08 20:00)']
+  status varchar(20) [not null, note: 'PENDING_PAYMENT | CONFIRMED | CANCELLED | EXPIRED | NO_SHOW | COMPLETED']
+  source varchar(10) [not null, note: 'ONLINE | PHONE | CHAT']
+  price numeric(10,2) [not null, note: 'Price at the time of booking, so later price changes do not affect it']
+  deposit_amount numeric(10,2) [not null, default: 0]
+  payment_status varchar(20) [not null, note: 'UNPAID | PAY_AT_VENUE | DEPOSIT_PAID | PAID | REFUNDED']
+  cancel_token varchar(64) [not null, unique, note: 'Random secret in the cancellation link, so guests can cancel without logging in']
+  cancel_reason text
+  cancelled_at timestamptz
+  created_at timestamptz [not null, default: `now()`]
+  updated_at timestamptz [not null, default: `now()`]
+
+  indexes {
+    (business_id, time_range) [name: 'idx_bookings_business_time', note: 'Speeds up the daily schedule; created as a GiST index in the migration']
+    customer_id
+  }
+
+  Note: '''
+  Prevents double bookings at the database level (US-10, criterion 3):
+
+  CREATE EXTENSION IF NOT EXISTS btree_gist;
+
+  ALTER TABLE bookings ADD CONSTRAINT no_overlapping_bookings
+    EXCLUDE USING gist (resource_id WITH =, time_range WITH &&)
+    WHERE (status NOT IN ('CANCELLED', 'EXPIRED'));
+
+  Two active bookings for the same resource can never have overlapping time ranges.
+  Cancelled and expired bookings are ignored, so their slots become free again.
+  (US-09 to US-13, US-19 to US-21)
+  '''
+}
+
+Table blocked_slots {
+  id uuid [pk, default: `gen_random_uuid()`]
+  resource_id uuid [not null, ref: > resources.id]
+  time_range tstzrange [not null]
+  reason varchar(255)
+  created_by uuid [not null, ref: > users.id]
+  created_at timestamptz [not null, default: `now()`]
+
+  Note: 'Slots the owner closes for maintenance or private events. Should priority. (US-22)'
+}
+
+// ---------- Payments and notifications ----------
+
+Table payments {
+  id uuid [pk, default: `gen_random_uuid()`]
+  booking_id uuid [not null, ref: > bookings.id]
+  amount numeric(10,2) [not null]
+  currency char(3) [not null, default: 'LKR']
+  provider varchar(20) [not null, default: 'PAYHERE']
+  provider_order_id varchar(100) [not null, unique, note: 'Order ID sent to PayHere']
+  provider_payment_id varchar(100) [note: 'Payment ID returned by PayHere']
+  status varchar(20) [not null, note: 'PENDING | SUCCESS | FAILED | REFUNDED']
+  paid_at timestamptz
+  created_at timestamptz [not null, default: `now()`]
+
+  Note: 'One booking can have several payment attempts, e.g. a failed attempt and then a successful one. (US-26)'
+}
+
+Table notifications {
+  id uuid [pk, default: `gen_random_uuid()`]
+  booking_id uuid [not null, ref: > bookings.id]
+  channel varchar(10) [not null, default: 'EMAIL', note: 'EMAIL in the MVP; SMS | WHATSAPP later']
+  type varchar(20) [not null, note: 'CONFIRMATION | REMINDER | CANCELLATION']
+  status varchar(10) [not null, default: 'PENDING', note: 'PENDING | SENT | FAILED | SKIPPED']
+  scheduled_at timestamptz [not null]
+  sent_at timestamptz
+
+  indexes {
+    (status, scheduled_at)
+  }
+
+  Note: 'A scheduled job sends PENDING notifications whose time has come. Recording them stops the same reminder being sent twice. (US-12, US-20, US-27)'
+}
