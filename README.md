@@ -66,6 +66,8 @@ flowchart LR
 
 The backend is a modular monolith and the only entry point for the apps. A separate Python service runs the AI assistant. See the [architecture documentation](docs/architecture/README.md) for the full diagrams, the booking flow and the reasons behind each decision, and the [database design](docs/database/README.md) for the ERD.
 
+Key technical decisions are recorded as [Architecture Decision Records](docs/adr/), starting with [ADR-001: Use PostgreSQL](docs/adr/001-use-postgresql.md).
+
 ## Tech stack
 
 | Layer | Technologies |
