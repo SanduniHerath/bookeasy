@@ -52,16 +52,19 @@ The platform is built around a generic **resource + time slot** model, so new bu
 
 ## Planned architecture
 
+```mermaid
+flowchart LR
+    web["Web app<br/>Next.js"] -->|"REST + WebSocket"| api["Backend API<br/>Spring Boot"]
+    mobile["Mobile app<br/>Flutter"] -->|"REST + WebSocket"| api
+    api -->|"SQL"| db[("PostgreSQL<br/>with pgvector")]
+    api -->|"Slot holds"| redis[("Redis")]
+    api <-->|"Chat and tool calls (REST)"| ai["AI service<br/>FastAPI"]
+    ai -->|"Prompts"| gemini["Gemini API"]
+    payhere["PayHere"] -->|"Payment webhook"| api
+    api -->|"Emails"| resend["Resend"]
 ```
-  Web app (Next.js)        Mobile app (Flutter)
-          │                        │
-          └──── REST API + WebSockets ────┐
-                                          ▼
-                          Backend API (Spring Boot) ◄──► AI service (FastAPI)
-                          │          │          │                │
-                     PostgreSQL    Redis    PayHere, email    Gemini API
-                     + pgvector  (slot locks)   and SMS
-```
+
+The backend is a modular monolith and the only entry point for the apps. A separate Python service runs the AI assistant. See the [architecture documentation](docs/architecture/README.md) for the full diagrams, the booking flow and the reasons behind each decision, and the [database design](docs/database/README.md) for the ERD.
 
 ## Tech stack
 
