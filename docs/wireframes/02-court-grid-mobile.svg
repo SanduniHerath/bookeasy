@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="952" viewBox="0 0 830 952" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+<title>02 · Court grid (mobile)</title>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#f1f1f1"/><line x1="0" y1="0" x2="0" y2="8" stroke="#d4d4d4" stroke-width="4"/></pattern></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="44" font-size="22" font-weight="bold" fill="#2b2b2b">02 · Court grid (mobile)</text>
+<text x="40" y="70" font-size="14" fill="#7a7a7a">Choosing a date, a court and a free slot</text>
+<text x="40" y="98" font-size="14" font-weight="bold" fill="#7a7a7a">Mobile, 360 px</text>
+<rect x="40" y="112" width="360" height="800" rx="20" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="41" y="113" width="358" height="44" rx="20" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<rect x="41" y="136" width="358" height="21" rx="0" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<rect x="54" y="122" width="332" height="26" rx="13" fill="#ffffff" stroke="#d4d4d4" stroke-width="1"/>
+<text x="220.0" y="140" font-size="12" font-weight="normal" text-anchor="middle" fill="#7a7a7a">bookeasy.app/galaxy-futsal/slots</text>
+<text x="56" y="188" font-size="22" font-weight="bold" text-anchor="start" fill="#2b2b2b">‹</text>
+<text x="80" y="187" font-size="18" font-weight="bold" text-anchor="start" fill="#2b2b2b">Choose a slot</text>
+<rect x="56" y="206" width="48" height="56" rx="8" fill="#3a3a3a" stroke="#3a3a3a" stroke-width="1.5"/>
+<text x="80" y="226" font-size="11" font-weight="normal" text-anchor="middle" fill="#ffffff">Today</text>
+<text x="80" y="250" font-size="17" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<rect x="112" y="206" width="48" height="56" rx="8" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="136" y="226" font-size="11" font-weight="normal" text-anchor="middle" fill="#7a7a7a">Sun</text>
+<text x="136" y="250" font-size="17" font-weight="bold" text-anchor="middle" fill="#2b2b2b">6</text>
+<rect x="168" y="206" width="48" height="56" rx="8" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="192" y="226" font-size="11" font-weight="normal" text-anchor="middle" fill="#7a7a7a">Mon</text>
+<text x="192" y="250" font-size="17" font-weight="bold" text-anchor="middle" fill="#2b2b2b">7</text>
+<rect x="224" y="206" width="48" height="56" rx="8" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="248" y="226" font-size="11" font-weight="normal" text-anchor="middle" fill="#7a7a7a">Tue</text>
+<text x="248" y="250" font-size="17" font-weight="bold" text-anchor="middle" fill="#2b2b2b">8</text>
+<rect x="280" y="206" width="48" height="56" rx="8" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="304" y="226" font-size="11" font-weight="normal" text-anchor="middle" fill="#7a7a7a">Wed</text>
+<text x="304" y="250" font-size="17" font-weight="bold" text-anchor="middle" fill="#2b2b2b">9</text>
+<rect x="336" y="206" width="48" height="56" rx="8" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="360" y="226" font-size="11" font-weight="normal" text-anchor="middle" fill="#7a7a7a">Thu</text>
+<text x="360" y="250" font-size="17" font-weight="bold" text-anchor="middle" fill="#2b2b2b">10</text>
+<circle cx="392" cy="234" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="392" y="238" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="56" y="276" width="328" height="36" rx="8" fill="#ffffff" stroke="#3a3a3a" stroke-width="1.5"/>
+<text x="110.66666666666666" y="298.55" font-size="13" font-weight="normal" text-anchor="middle" fill="#2b2b2b">Court 1</text>
+<rect x="168.33333333333331" y="279" width="103.33333333333333" height="30" rx="6" fill="#3a3a3a" stroke="none" stroke-width="1.5"/>
+<text x="220.0" y="298.55" font-size="13" font-weight="bold" text-anchor="middle" fill="#ffffff">Court 2</text>
+<text x="329.3333333333333" y="298.55" font-size="13" font-weight="normal" text-anchor="middle" fill="#2b2b2b">Court 3</text>
+<circle cx="392" cy="294" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="392" y="298" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<text x="56" y="336" font-size="13" font-weight="normal" text-anchor="start" fill="#7a7a7a">Badminton · LKR 2,500 per hour</text>
+<rect x="56" y="348" width="14" height="14" rx="3" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="76" y="360" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">Free</text>
+<rect x="136" y="348" width="14" height="14" rx="3" fill="#d4d4d4" stroke="#d4d4d4" stroke-width="1.5"/>
+<text x="156" y="360" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">Booked</text>
+<rect x="216" y="348" width="14" height="14" rx="3" fill="url(#hatch)" stroke="#d4d4d4" stroke-width="1.5"/>
+<text x="236" y="360" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">Blocked</text>
+<rect x="296" y="348" width="14" height="14" rx="3" fill="#f7f7f7" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="316" y="360" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">Past</text>
+<circle cx="392" cy="355" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="392" y="359" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<rect x="56" y="376" width="328" height="46" rx="8" fill="#f7f7f7" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="70" y="404" font-size="14" font-weight="normal" text-anchor="start" fill="#b5b5b5">4:00 – 5:00 pm</text>
+<text x="370" y="404" font-size="13" font-weight="normal" text-anchor="end" fill="#b5b5b5">Past</text>
+<rect x="56" y="428" width="328" height="46" rx="8" fill="#d4d4d4" stroke="#d4d4d4" stroke-width="1.5"/>
+<text x="70" y="456" font-size="14" font-weight="normal" text-anchor="start" fill="#2b2b2b">5:00 – 6:00 pm</text>
+<text x="370" y="456" font-size="13" font-weight="normal" text-anchor="end" fill="#2b2b2b">Booked</text>
+<rect x="56" y="480" width="328" height="46" rx="8" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="70" y="508" font-size="14" font-weight="bold" text-anchor="start" fill="#2b2b2b">6:00 – 7:00 pm</text>
+<text x="370" y="508" font-size="13" font-weight="normal" text-anchor="end" fill="#2b2b2b">LKR 2,500</text>
+<rect x="56" y="532" width="328" height="46" rx="8" fill="#3a3a3a" stroke="#3a3a3a" stroke-width="1.5"/>
+<text x="70" y="560" font-size="14" font-weight="bold" text-anchor="start" fill="#ffffff">7:00 – 8:00 pm</text>
+<text x="370" y="560" font-size="13" font-weight="bold" text-anchor="end" fill="#ffffff">Selected ✓</text>
+<rect x="56" y="584" width="328" height="46" rx="8" fill="#d4d4d4" stroke="#d4d4d4" stroke-width="1.5"/>
+<text x="70" y="612" font-size="14" font-weight="normal" text-anchor="start" fill="#2b2b2b">8:00 – 9:00 pm</text>
+<text x="370" y="612" font-size="13" font-weight="normal" text-anchor="end" fill="#2b2b2b">Booked</text>
+<rect x="56" y="636" width="328" height="46" rx="8" fill="url(#hatch)" stroke="#d4d4d4" stroke-width="1.5"/>
+<text x="70" y="664" font-size="14" font-weight="normal" text-anchor="start" fill="#2b2b2b">9:00 – 10:00 pm</text>
+<text x="370" y="664" font-size="13" font-weight="normal" text-anchor="end" fill="#2b2b2b">Blocked</text>
+<rect x="56" y="688" width="328" height="46" rx="8" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="70" y="716" font-size="14" font-weight="bold" text-anchor="start" fill="#2b2b2b">10:00 – 11:00 pm</text>
+<text x="370" y="716" font-size="13" font-weight="normal" text-anchor="end" fill="#2b2b2b">LKR 2,500</text>
+<circle cx="392" cy="607" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="392" y="611" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<line x1="40" y1="788" x2="400" y2="788" stroke="#d4d4d4" stroke-width="1"/>
+<text x="56" y="814" font-size="14" font-weight="bold" text-anchor="start" fill="#2b2b2b">Court 2 · Today, 7:00 – 8:00 pm</text>
+<text x="56" y="836" font-size="13" font-weight="normal" text-anchor="start" fill="#7a7a7a">LKR 2,500 · deposit LKR 1,000</text>
+<rect x="56" y="850" width="328" height="48" rx="8" fill="#3a3a3a" stroke="#3a3a3a" stroke-width="1.5"/>
+<text x="220.0" y="879.25" font-size="15" font-weight="bold" text-anchor="middle" fill="#ffffff">Continue</text>
+<circle cx="392" cy="874" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="392" y="878" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<text x="450" y="132" font-size="16" font-weight="bold" text-anchor="start" fill="#2b2b2b">Notes</text>
+<circle cx="461" cy="157" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="461" y="161" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<text x="480" y="162" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">Date strip: today and the next 13 days.</text>
+<text x="480" y="181" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">Swipe for more (US-09).</text>
+<circle cx="461" cy="207" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="461" y="211" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<text x="480" y="212" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">One court at a time on phones, because a</text>
+<text x="480" y="231" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">grid of every court is too wide for a small</text>
+<text x="480" y="250" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">screen (US-09).</text>
+<circle cx="461" cy="276" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="461" y="280" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<text x="480" y="281" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">Slot states: free, booked, blocked and past.</text>
+<text x="480" y="300" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">Past slots cannot be selected (US-09,</text>
+<text x="480" y="319" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">US-22).</text>
+<circle cx="461" cy="345" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="461" y="349" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<text x="480" y="350" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">When someone else books a slot, it changes</text>
+<text x="480" y="369" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">to Booked straight away, without refreshing</text>
+<text x="480" y="388" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">(WebSocket, US-09).</text>
+<circle cx="461" cy="414" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="461" y="418" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<text x="480" y="419" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">Summary of the selected slot. Continue holds</text>
+<text x="480" y="438" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">the slot for 5 minutes and opens the booking</text>
+<text x="480" y="457" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">form (US-11).</text>
+<rect x="40" y="112" width="360" height="800" rx="20" fill="none" stroke="#3a3a3a" stroke-width="2.5"/>
+</svg>
