@@ -1,0 +1,20 @@
+# Local development services. Start them with: docker compose up -d
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: bookeasy
+      POSTGRES_USER: bookeasy
+      POSTGRES_PASSWORD: bookeasy # local development only, never used in production
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bookeasy -d bookeasy"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  postgres-data:
