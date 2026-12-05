@@ -95,8 +95,8 @@ Key technical decisions are recorded as [Architecture Decision Records](docs/adr
 
 ## Roadmap
 
-- [ ] Phase 0: Project setup
-- [ ] Phase 1: Planning and design (field research, user stories, database design, architecture)
+- [x] Phase 0: Project setup
+- [x] Phase 1: Planning and design (field research, user stories, database design, architecture)
 - [ ] Phase 2: Backend API with double-booking prevention
 - [ ] Phase 3: Web frontend
 - [ ] Phase 4: Real-time features, payments and notifications
