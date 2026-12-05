@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1083" viewBox="0 0 1280 1083" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+<title>05 · Owner dashboard: schedule (desktop)</title>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#f1f1f1"/><line x1="0" y1="0" x2="0" y2="8" stroke="#d4d4d4" stroke-width="4"/></pattern></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="44" font-size="22" font-weight="bold" fill="#2b2b2b">05 · Owner dashboard: schedule (desktop)</text>
+<text x="40" y="70" font-size="14" fill="#7a7a7a">The whole day at a glance, with details of the selected booking on the right</text>
+<text x="40" y="98" font-size="14" font-weight="bold" fill="#7a7a7a">Desktop, 1200 px (time now: 6:30 pm)</text>
+<rect x="40" y="112" width="1200" height="720" rx="10" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="41" y="113" width="1198" height="40" rx="10" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<rect x="41" y="132" width="1198" height="21" rx="0" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<circle cx="60" cy="133" r="5" fill="#d4d4d4" stroke="none" stroke-width="1.5"/>
+<circle cx="78" cy="133" r="5" fill="#d4d4d4" stroke="none" stroke-width="1.5"/>
+<circle cx="96" cy="133" r="5" fill="#d4d4d4" stroke="none" stroke-width="1.5"/>
+<rect x="340" y="120" width="600" height="26" rx="13" fill="#ffffff" stroke="#d4d4d4" stroke-width="1"/>
+<text x="640" y="138" font-size="12" font-weight="normal" text-anchor="middle" fill="#7a7a7a">bookeasy.app/dashboard</text>
+<line x1="40" y1="153" x2="1240" y2="153" stroke="#d4d4d4" stroke-width="1"/>
+<rect x="41" y="154" width="199" height="677" rx="0" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<text x="64" y="194" font-size="18" font-weight="bold" text-anchor="start" fill="#2b2b2b">BookEasy</text>
+<rect x="52" y="220" width="176" height="32" rx="6" fill="#ffffff" stroke="#3a3a3a" stroke-width="1.5"/>
+<rect x="64" y="229" width="14" height="14" rx="3" fill="#3a3a3a" stroke="#3a3a3a" stroke-width="1.5"/>
+<text x="88" y="241" font-size="14" font-weight="bold" text-anchor="start" fill="#2b2b2b">Schedule</text>
+<rect x="64" y="269" width="14" height="14" rx="3" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="88" y="281" font-size="14" font-weight="normal" text-anchor="start" fill="#7a7a7a">Courts</text>
+<rect x="64" y="309" width="14" height="14" rx="3" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="88" y="321" font-size="14" font-weight="normal" text-anchor="start" fill="#7a7a7a">Customers</text>
+<rect x="64" y="349" width="14" height="14" rx="3" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="88" y="361" font-size="14" font-weight="normal" text-anchor="start" fill="#7a7a7a">Reports</text>
+<rect x="64" y="389" width="14" height="14" rx="3" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="88" y="401" font-size="14" font-weight="normal" text-anchor="start" fill="#7a7a7a">Settings</text>
+<text x="64" y="808" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">Galaxy Futsal &amp; Cricket</text>
+<circle cx="240" cy="236" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="240" y="240" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<text x="264" y="200" font-size="22" font-weight="bold" text-anchor="start" fill="#2b2b2b">Schedule</text>
+<rect x="420" y="176" width="230" height="34" rx="8" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="436" y="199" font-size="16" font-weight="bold" text-anchor="start" fill="#2b2b2b">‹</text>
+<text x="535" y="198" font-size="14" font-weight="bold" text-anchor="middle" fill="#2b2b2b">Today, Sat 5 Dec</text>
+<text x="634" y="199" font-size="16" font-weight="bold" text-anchor="end" fill="#2b2b2b">›</text>
+<rect x="724" y="176" width="172" height="34" rx="8" fill="#3a3a3a" stroke="#3a3a3a" stroke-width="1.5"/>
+<text x="810.0" y="197.55" font-size="13" font-weight="bold" text-anchor="middle" fill="#ffffff">+ Add phone booking</text>
+<rect x="264" y="224" width="152" height="58" rx="8" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<text x="278" y="250" font-size="17" font-weight="bold" text-anchor="start" fill="#2b2b2b">12</text>
+<text x="278" y="270" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">Bookings</text>
+<rect x="424" y="224" width="152" height="58" rx="8" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<text x="438" y="250" font-size="17" font-weight="bold" text-anchor="start" fill="#2b2b2b">LKR 18,000</text>
+<text x="438" y="270" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">Income</text>
+<rect x="584" y="224" width="152" height="58" rx="8" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<text x="598" y="250" font-size="17" font-weight="bold" text-anchor="start" fill="#2b2b2b">7</text>
+<text x="598" y="270" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">Deposits paid</text>
+<rect x="744" y="224" width="152" height="58" rx="8" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<text x="758" y="250" font-size="17" font-weight="bold" text-anchor="start" fill="#2b2b2b">1</text>
+<text x="758" y="270" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">No-shows</text>
+<circle cx="900" cy="253" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="900" y="257" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<text x="419.0" y="320" font-size="13" font-weight="bold" text-anchor="middle" fill="#2b2b2b">Court 1 · Futsal</text>
+<text x="609.0" y="320" font-size="13" font-weight="bold" text-anchor="middle" fill="#2b2b2b">Court 2 · Badminton</text>
+<text x="799.0" y="320" font-size="13" font-weight="bold" text-anchor="middle" fill="#2b2b2b">Court 3 · Cricket nets</text>
+<line x1="264" y1="334" x2="894" y2="334" stroke="#e3e3e3" stroke-width="1"/>
+<text x="264" y="350" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">4 pm</text>
+<line x1="264" y1="398" x2="894" y2="398" stroke="#e3e3e3" stroke-width="1"/>
+<text x="264" y="414" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">5 pm</text>
+<line x1="264" y1="462" x2="894" y2="462" stroke="#e3e3e3" stroke-width="1"/>
+<text x="264" y="478" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">6 pm</text>
+<line x1="264" y1="526" x2="894" y2="526" stroke="#e3e3e3" stroke-width="1"/>
+<text x="264" y="542" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">7 pm</text>
+<line x1="264" y1="590" x2="894" y2="590" stroke="#e3e3e3" stroke-width="1"/>
+<text x="264" y="606" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">8 pm</text>
+<line x1="264" y1="654" x2="894" y2="654" stroke="#e3e3e3" stroke-width="1"/>
+<text x="264" y="670" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">9 pm</text>
+<line x1="264" y1="718" x2="894" y2="718" stroke="#e3e3e3" stroke-width="1"/>
+<text x="264" y="734" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">10 pm</text>
+<line x1="264" y1="782" x2="894" y2="782" stroke="#e3e3e3" stroke-width="1"/>
+<line x1="324" y1="298" x2="324" y2="782" stroke="#e3e3e3" stroke-width="1"/>
+<line x1="514" y1="298" x2="514" y2="782" stroke="#e3e3e3" stroke-width="1"/>
+<line x1="704" y1="298" x2="704" y2="782" stroke="#e3e3e3" stroke-width="1"/>
+<line x1="894" y1="298" x2="894" y2="782" stroke="#e3e3e3" stroke-width="1"/>
+<rect x="329" y="338" width="180" height="56" rx="6" fill="#f1f1f1" stroke="#d4d4d4" stroke-width="1.5"/>
+<text x="339" y="360" font-size="13" font-weight="bold" text-anchor="start" fill="#7a7a7a">Nimal Perera</text>
+<text x="339" y="379" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">Completed · Paid</text>
+<rect x="329" y="466" width="180" height="56" rx="6" fill="#ffffff" stroke="#3a3a3a" stroke-width="1.5"/>
+<text x="339" y="488" font-size="13" font-weight="bold" text-anchor="start" fill="#2b2b2b">Amal Jayasuriya</text>
+<text x="339" y="507" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">Online · Deposit paid</text>
+<rect x="329" y="530" width="180" height="56" rx="6" fill="#ffffff" stroke="#3a3a3a" stroke-width="3.5"/>
+<text x="339" y="552" font-size="13" font-weight="bold" text-anchor="start" fill="#2b2b2b">Ruwan Silva ⚠</text>
+<text x="339" y="571" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">Phone · Pay at venue</text>
+<rect x="519" y="402" width="180" height="56" rx="6" fill="#3a3a3a" stroke="#3a3a3a" stroke-width="1.5"/>
+<text x="529" y="424" font-size="13" font-weight="bold" text-anchor="start" fill="#ffffff">Kamal Fernando</text>
+<text x="529" y="443" font-size="12" font-weight="normal" text-anchor="start" fill="#dddddd">No-show</text>
+<rect x="519" y="594" width="180" height="120" rx="6" fill="#ffffff" stroke="#3a3a3a" stroke-width="1.5"/>
+<text x="529" y="616" font-size="13" font-weight="bold" text-anchor="start" fill="#2b2b2b">Team Lions</text>
+<text x="529" y="635" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">Online · Paid</text>
+<rect x="709" y="466" width="180" height="56" rx="6" fill="#ffffff" stroke="#3a3a3a" stroke-width="1.5"/>
+<text x="719" y="488" font-size="13" font-weight="bold" text-anchor="start" fill="#2b2b2b">Dilan Kumara</text>
+<text x="719" y="507" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">Online · Deposit paid</text>
+<rect x="709" y="658" width="180" height="56" rx="6" fill="url(#hatch)" stroke="#d4d4d4" stroke-width="1.5"/>
+<text x="719" y="680" font-size="13" font-weight="bold" text-anchor="start" fill="#2b2b2b">Blocked</text>
+<text x="719" y="699" font-size="12" font-weight="normal" text-anchor="start" fill="#2b2b2b">Maintenance</text>
+<line x1="324" y1="494.0" x2="894" y2="494.0" stroke="#e8590c" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="320" y="498.0" font-size="11" font-weight="bold" text-anchor="end" fill="#e8590c">6:30</text>
+<circle cx="898" cy="316" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="898" y="320" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<circle cx="884" cy="664" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="884" y="668" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">7</text>
+<line x1="920" y1="154" x2="920" y2="831" stroke="#d4d4d4" stroke-width="1"/>
+<text x="944" y="194" font-size="16" font-weight="bold" text-anchor="start" fill="#2b2b2b">Booking BE-4F8K2</text>
+<text x="1216" y="194" font-size="14" font-weight="normal" text-anchor="end" fill="#7a7a7a">✕</text>
+<text x="944" y="218" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">Court 1 · Futsal · 7:00 – 8:00 pm</text>
+<text x="944" y="238" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">Sat 5 Dec · Added by phone</text>
+<line x1="944" y1="254" x2="1216" y2="254" stroke="#d4d4d4" stroke-width="1"/>
+<text x="944" y="280" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">Customer</text>
+<text x="944" y="302" font-size="15" font-weight="bold" text-anchor="start" fill="#2b2b2b">Ruwan Silva</text>
+<text x="944" y="322" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">071 234 5678</text>
+<rect x="944" y="336" width="272" height="58" rx="8" fill="#f1f1f1" stroke="#3a3a3a" stroke-width="1.5"/>
+<text x="958" y="359" font-size="13" font-weight="bold" text-anchor="start" fill="#2b2b2b">⚠ 2 no-shows in 6 bookings</text>
+<text x="958" y="380" font-size="12" font-weight="normal" text-anchor="start" fill="#2b2b2b" text-decoration="underline">View customer history ›</text>
+<circle cx="1220" cy="365" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="1220" y="369" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<line x1="944" y1="410" x2="1216" y2="410" stroke="#d4d4d4" stroke-width="1"/>
+<text x="944" y="436" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">Payment</text>
+<text x="944" y="458" font-size="14" font-weight="normal" text-anchor="start" fill="#2b2b2b">Pay at venue · LKR 2,500</text>
+<rect x="944" y="472" width="272" height="36" rx="8" fill="#ffffff" stroke="#3a3a3a" stroke-width="1.5"/>
+<text x="1080.0" y="494.55" font-size="13" font-weight="bold" text-anchor="middle" fill="#2b2b2b">Mark as paid</text>
+<circle cx="1220" cy="490" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="1220" y="494" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<line x1="944" y1="526" x2="1216" y2="526" stroke="#d4d4d4" stroke-width="1"/>
+<rect x="944" y="542" width="272" height="36" rx="8" fill="#ffffff" stroke="#d4d4d4" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="1080.0" y="564.55" font-size="13" font-weight="bold" text-anchor="middle" fill="#aaaaaa">Mark no-show</text>
+<text x="944" y="596" font-size="11" font-weight="normal" text-anchor="start" fill="#7a7a7a">Available after the booking starts (7:00 pm)</text>
+<rect x="944" y="612" width="272" height="36" rx="8" fill="#ffffff" stroke="#3a3a3a" stroke-width="1.5"/>
+<text x="1080.0" y="634.55" font-size="13" font-weight="bold" text-anchor="middle" fill="#2b2b2b">Cancel booking</text>
+<text x="944" y="666" font-size="11" font-weight="normal" text-anchor="start" fill="#7a7a7a">You will be asked for a reason</text>
+<circle cx="1220" cy="596" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="1220" y="600" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">6</text>
+<text x="40" y="880" font-size="16" font-weight="bold" text-anchor="start" fill="#2b2b2b">Notes</text>
+<circle cx="51" cy="905" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="51" y="909" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<text x="70" y="910" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">Sidebar: Schedule, Courts, Customers, Reports and Settings.</text>
+<circle cx="51" cy="936" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="51" y="940" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<text x="70" y="941" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">Today&#x27;s numbers: bookings, income, deposits and no-shows (US-24).</text>
+<circle cx="51" cy="967" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="51" y="971" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<text x="70" y="972" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">Timeline with courts as columns. The dashed line is the current time, and new</text>
+<text x="70" y="991" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">bookings appear live (US-18).</text>
+<circle cx="51" cy="1017" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="51" y="1021" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<text x="70" y="1022" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">The selected customer&#x27;s no-show warning and booking history (US-21, US-23).</text>
+<text x="660" y="880" font-size="16" font-weight="bold" text-anchor="start" fill="#2b2b2b"></text>
+<circle cx="671" cy="905" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="671" y="909" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<text x="690" y="910" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">Pay at venue bookings can be marked as paid (US-19).</text>
+<circle cx="671" cy="936" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="671" y="940" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">6</text>
+<text x="690" y="941" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">Mark no-show only works after the start time. Cancelling asks for a reason</text>
+<text x="690" y="960" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">(US-20, US-21).</text>
+<circle cx="671" cy="986" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="671" y="990" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">7</text>
+<text x="690" y="991" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">Blocked slots for maintenance or private events (US-22).</text>
+<rect x="40" y="112" width="1200" height="720" rx="10" fill="none" stroke="#3a3a3a" stroke-width="2.5"/>
+</svg>

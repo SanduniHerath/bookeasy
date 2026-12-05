@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="952" viewBox="0 0 1230 952" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+<title>04 · Log in and register (mobile)</title>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#f1f1f1"/><line x1="0" y1="0" x2="0" y2="8" stroke="#d4d4d4" stroke-width="4"/></pattern></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="44" font-size="22" font-weight="bold" fill="#2b2b2b">04 · Log in and register (mobile)</text>
+<text x="40" y="70" font-size="14" fill="#7a7a7a">Accounts are for owners and admins. Customers can book as guests</text>
+<text x="40" y="98" font-size="14" font-weight="bold" fill="#7a7a7a">Log in</text>
+<rect x="40" y="112" width="360" height="800" rx="20" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="41" y="113" width="358" height="44" rx="20" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<rect x="41" y="136" width="358" height="21" rx="0" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<rect x="54" y="122" width="332" height="26" rx="13" fill="#ffffff" stroke="#d4d4d4" stroke-width="1"/>
+<text x="220.0" y="140" font-size="12" font-weight="normal" text-anchor="middle" fill="#7a7a7a">bookeasy.app/login</text>
+<text x="220" y="240" font-size="26" font-weight="bold" text-anchor="middle" fill="#2b2b2b">BookEasy</text>
+<text x="220" y="266" font-size="14" font-weight="normal" text-anchor="middle" fill="#7a7a7a">Log in to your account</text>
+<text x="56" y="312" font-size="13" font-weight="bold" text-anchor="start" fill="#2b2b2b">Email</text>
+<rect x="56" y="320" width="328" height="40" rx="6" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="68" y="345.0" font-size="14" font-weight="normal" text-anchor="start" fill="#2b2b2b">nimal@example.com</text>
+<text x="56" y="384" font-size="13" font-weight="bold" text-anchor="start" fill="#2b2b2b">Password</text>
+<rect x="56" y="392" width="328" height="40" rx="6" fill="#ffffff" stroke="#3a3a3a" stroke-width="2.5"/>
+<text x="68" y="417.0" font-size="14" font-weight="normal" text-anchor="start" fill="#2b2b2b">••••••••</text>
+<text x="372" y="417.0" font-size="13" font-weight="normal" text-anchor="end" fill="#7a7a7a">Show</text>
+<text x="56" y="450" font-size="12" font-weight="bold" text-anchor="start" fill="#2b2b2b">⚠ Incorrect email or password</text>
+<circle cx="392" cy="412" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="392" y="416" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="56" y="474" width="328" height="48" rx="8" fill="#3a3a3a" stroke="#3a3a3a" stroke-width="1.5"/>
+<text x="220.0" y="503.25" font-size="15" font-weight="bold" text-anchor="middle" fill="#ffffff">Log in</text>
+<circle cx="392" cy="498" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="392" y="502" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<text x="220" y="558" font-size="13" font-weight="normal" text-anchor="middle" fill="#7a7a7a">New business owner?</text>
+<text x="220" y="578" font-size="13" font-weight="bold" text-anchor="middle" fill="#2b2b2b" text-decoration="underline">Create an account</text>
+<rect x="56" y="608" width="328" height="64" rx="8" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<text x="68" y="634" font-size="12" font-weight="normal" text-anchor="start" fill="#2b2b2b">Booking a court? You don&#x27;t need an account.</text>
+<text x="68" y="652" font-size="12" font-weight="normal" text-anchor="start" fill="#2b2b2b">Just open the business&#x27;s booking link.</text>
+<circle cx="392" cy="640" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="392" y="644" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<text x="440" y="98" font-size="14" font-weight="bold" fill="#7a7a7a">Register (owner)</text>
+<rect x="440" y="112" width="360" height="800" rx="20" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="441" y="113" width="358" height="44" rx="20" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<rect x="441" y="136" width="358" height="21" rx="0" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<rect x="454" y="122" width="332" height="26" rx="13" fill="#ffffff" stroke="#d4d4d4" stroke-width="1"/>
+<text x="620.0" y="140" font-size="12" font-weight="normal" text-anchor="middle" fill="#7a7a7a">bookeasy.app/register</text>
+<text x="620" y="212" font-size="20" font-weight="bold" text-anchor="middle" fill="#2b2b2b">Create your owner account</text>
+<text x="620" y="236" font-size="13" font-weight="normal" text-anchor="middle" fill="#7a7a7a">List your courts and take bookings online</text>
+<text x="456" y="272" font-size="13" font-weight="bold" text-anchor="start" fill="#2b2b2b">Full name</text>
+<rect x="456" y="280" width="328" height="40" rx="6" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="468" y="305.0" font-size="14" font-weight="normal" text-anchor="start" fill="#2b2b2b">Nimal Perera</text>
+<text x="456" y="340" font-size="13" font-weight="bold" text-anchor="start" fill="#2b2b2b">Email</text>
+<rect x="456" y="348" width="328" height="40" rx="6" fill="#ffffff" stroke="#3a3a3a" stroke-width="2.5"/>
+<text x="468" y="373.0" font-size="14" font-weight="normal" text-anchor="start" fill="#2b2b2b">nimal@example.com</text>
+<text x="456" y="406" font-size="12" font-weight="bold" text-anchor="start" fill="#2b2b2b">⚠ An account with this email already exists</text>
+<circle cx="792" cy="368" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="792" y="372" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<text x="456" y="428" font-size="13" font-weight="bold" text-anchor="start" fill="#2b2b2b">Phone number</text>
+<rect x="456" y="436" width="328" height="40" rx="6" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="468" y="461.0" font-size="14" font-weight="normal" text-anchor="start" fill="#2b2b2b">+94</text>
+<line x1="508" y1="442" x2="508" y2="470" stroke="#d4d4d4" stroke-width="1"/>
+<text x="518" y="461.0" font-size="14" font-weight="normal" text-anchor="start" fill="#2b2b2b">77 123 4567</text>
+<text x="456" y="496" font-size="13" font-weight="bold" text-anchor="start" fill="#2b2b2b">Password</text>
+<rect x="456" y="504" width="328" height="40" rx="6" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="468" y="529.0" font-size="14" font-weight="normal" text-anchor="start" fill="#2b2b2b">••••••</text>
+<text x="772" y="529.0" font-size="13" font-weight="normal" text-anchor="end" fill="#7a7a7a">Show</text>
+<text x="456" y="562" font-size="12" font-weight="normal" text-anchor="start" fill="#7a7a7a">At least 8 characters</text>
+<circle cx="792" cy="524" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="792" y="528" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<rect x="456" y="582" width="328" height="48" rx="8" fill="#3a3a3a" stroke="#3a3a3a" stroke-width="1.5"/>
+<text x="620.0" y="611.25" font-size="15" font-weight="bold" text-anchor="middle" fill="#ffffff">Create account</text>
+<text x="620" y="664" font-size="13" font-weight="normal" text-anchor="middle" fill="#7a7a7a">Already have an account?</text>
+<text x="620" y="684" font-size="13" font-weight="bold" text-anchor="middle" fill="#2b2b2b" text-decoration="underline">Log in</text>
+<text x="850" y="132" font-size="16" font-weight="bold" text-anchor="start" fill="#2b2b2b">Notes</text>
+<circle cx="861" cy="157" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="861" y="161" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<text x="880" y="162" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">Errors appear under the field to fix. A</text>
+<text x="880" y="181" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">wrong login does not say whether the email</text>
+<text x="880" y="200" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">or the password was wrong (US-02).</text>
+<circle cx="861" cy="226" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="861" y="230" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<text x="880" y="231" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">After logging in, each role goes to its own</text>
+<text x="880" y="250" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">page: owner dashboard, admin page or My</text>
+<text x="880" y="269" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">bookings (US-02).</text>
+<circle cx="861" cy="295" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="861" y="299" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<text x="880" y="300" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">Customers book as guests, so the login page</text>
+<text x="880" y="319" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">points them back to the booking link</text>
+<text x="880" y="338" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">(US-10).</text>
+<circle cx="861" cy="364" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="861" y="368" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<text x="880" y="369" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">An email address can only be used for one</text>
+<text x="880" y="388" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">account (US-01).</text>
+<circle cx="861" cy="414" r="11" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+<text x="861" y="418" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<text x="880" y="419" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">Password rule: at least 8 characters</text>
+<text x="880" y="438" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">(US-01).</text>
+<text x="850" y="477" font-size="14" font-weight="bold" text-anchor="start" fill="#2b2b2b">Also on this screen</text>
+<text x="854" y="501" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">•</text>
+<text x="868" y="501" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">Customer accounts (My bookings) are a Should</text>
+<text x="868" y="520" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">story and reuse this form (US-15).</text>
+<text x="854" y="547" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">•</text>
+<text x="868" y="547" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">After registering, the owner goes straight</text>
+<text x="868" y="566" font-size="13" font-weight="normal" text-anchor="start" fill="#2b2b2b">to creating a business profile (US-03).</text>
+<rect x="40" y="112" width="360" height="800" rx="20" fill="none" stroke="#3a3a3a" stroke-width="2.5"/>
+<rect x="440" y="112" width="360" height="800" rx="20" fill="none" stroke="#3a3a3a" stroke-width="2.5"/>
+</svg>
