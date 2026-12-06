@@ -42,10 +42,16 @@ Most customers will book as guests with just a name and phone number (US-10), an
 US-07 says a price change must not affect existing bookings. `bookings.price` stores the price at the time of booking, rather than reading the court's current price every time.
 
 ### 4. Double bookings are prevented by the database
-Each booking stores its time as a `tstzrange` (a range from start time to end time). A PostgreSQL **exclusion constraint** rejects any new booking whose time overlaps an active booking for the same resource:
+Each booking has a `start_at` and an `end_at` time. From these, the database generates a `time_range` column of type `tstzrange` (a range from start time to end time). A PostgreSQL **exclusion constraint** rejects any new booking whose time overlaps an active booking for the same resource:
 
 ```sql
 CREATE EXTENSION IF NOT EXISTS btree_gist;
+
+-- inside CREATE TABLE bookings
+start_at   TIMESTAMPTZ NOT NULL,
+end_at     TIMESTAMPTZ NOT NULL,
+time_range TSTZRANGE GENERATED ALWAYS AS (tstzrange(start_at, end_at, '[)')) STORED,
+CONSTRAINT chk_bookings_time CHECK (end_at > start_at)
 
 ALTER TABLE bookings ADD CONSTRAINT no_overlapping_bookings
   EXCLUDE USING gist (resource_id WITH =, time_range WITH &&)
@@ -55,6 +61,11 @@ ALTER TABLE bookings ADD CONSTRAINT no_overlapping_bookings
 - `&&` means "overlaps". `btree_gist` lets the same index also check `resource_id WITH =`.
 - Checking in the application code alone is not enough. Two requests that arrive at the same moment could both see the slot as free. The database checks every insert, so only one of them succeeds (US-10, criterion 3).
 - The `WHERE` condition ignores cancelled and expired bookings, so their slots become free again.
+- `'[)'` includes the start time and excludes the end time, so a 19:00–20:00 booking and a 20:00–21:00 booking do not overlap.
+- Java works with the plain `start_at` and `end_at` timestamps, because Hibernate does not map `tstzrange` out of the box. The database builds `time_range` itself (see [ADR-001](../adr/001-use-postgresql.md)).
+- `CHECK (end_at > start_at)` is needed as well. A booking from 19:00 to 19:00 gives an *empty* range, and an empty range overlaps nothing, so without the check it would get past the exclusion constraint.
+
+The full SQL is in the Flyway migration [`V1__create_schema.sql`](../../backend/src/main/resources/db/migration/V1__create_schema.sql). `blocked_slots` uses the same `start_at`, `end_at` and generated `time_range` columns.
 
 The 5-minute slot hold while a customer pays (US-11) is handled in Redis, before the booking reaches the database.
 
@@ -64,7 +75,7 @@ The 5-minute slot hold while a customer pays (US-11) is handled in Redis, before
 | `uuid` | All primary keys | IDs cannot be guessed. Someone who sees booking 123 cannot just try 124 |
 | `numeric(10,2)` | Money | Exact. `float` causes rounding errors with money |
 | `timestamptz` | Times | Stores the time zone, so times are always correct |
-| `tstzrange` | Booking times | Needed for the exclusion constraint |
+| `tstzrange` | Booking times (generated from `start_at` and `end_at`) | Needed for the exclusion constraint |
 | `jsonb` | Resource attributes | Flexible fields per business type that can still be searched |
 | `varchar` + `CHECK` | Statuses and types | Simpler to change than PostgreSQL enum types, and maps easily to Java enums |
 
