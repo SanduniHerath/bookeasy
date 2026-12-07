@@ -1,6 +1,8 @@
 // BookEasy database design (MVP: indoor sports courts)
 // Source for the ERD. View or edit it at https://dbdiagram.io
 // Status columns are VARCHAR with CHECK constraints; the allowed values are in each column's note.
+// The SQL that creates this schema is in backend/src/main/resources/db/migration (Flyway).
+// If the two ever differ, the migrations are what the real database uses.
 
 Project bookeasy {
   database_type: 'PostgreSQL'
@@ -114,11 +116,13 @@ Table bookings {
   resource_id uuid [not null, ref: > resources.id]
   customer_id uuid [not null, ref: > customers.id]
   created_by uuid [ref: > users.id, note: 'The owner for phone bookings, or the logged-in customer; null for guests']
-  time_range tstzrange [not null, note: 'Start and end of the booking, e.g. [2027-01-08 19:00, 2027-01-08 20:00)']
+  start_at timestamptz [not null, note: 'Start of the booking, e.g. 2027-01-08 19:00']
+  end_at timestamptz [not null, note: 'End of the booking, e.g. 2027-01-08 20:00. CHECK (end_at > start_at)']
+  time_range tstzrange [note: 'Generated column: tstzrange(start_at, end_at) with the start included and the end excluded. Built by the database from start_at and end_at; the Java code never writes it']
   status varchar(20) [not null, note: 'PENDING_PAYMENT | CONFIRMED | CANCELLED | EXPIRED | NO_SHOW | COMPLETED']
   source varchar(10) [not null, note: 'ONLINE | PHONE | CHAT']
   price numeric(10,2) [not null, note: 'Price at the time of booking, so later price changes do not affect it']
-  deposit_amount numeric(10,2) [not null, default: 0]
+  deposit_amount numeric(10,2) [not null, default: 0, note: 'Between 0 and price']
   payment_status varchar(20) [not null, note: 'UNPAID | PAY_AT_VENUE | DEPOSIT_PAID | PAID | REFUNDED']
   cancel_token varchar(64) [not null, unique, note: 'Random secret in the cancellation link, so guests can cancel without logging in']
   cancel_reason text
@@ -128,7 +132,8 @@ Table bookings {
 
   indexes {
     (business_id, time_range) [name: 'idx_bookings_business_time', note: 'Speeds up the daily schedule; created as a GiST index in the migration']
-    customer_id
+    customer_id [name: 'idx_bookings_customer']
+    created_by [name: 'idx_bookings_created_by']
   }
 
   Note: '''
@@ -142,6 +147,9 @@ Table bookings {
 
   Two active bookings for the same resource can never have overlapping time ranges.
   Cancelled and expired bookings are ignored, so their slots become free again.
+  '[)' means the start is included and the end is not, so 19:00-20:00 and 20:00-21:00 can both be booked.
+  CHECK (end_at > start_at) also rejects zero-length bookings: their range is empty,
+  and an empty range overlaps nothing, so it would get past the exclusion constraint.
   (US-09 to US-13, US-19 to US-21)
   '''
 }
@@ -149,10 +157,17 @@ Table bookings {
 Table blocked_slots {
   id uuid [pk, default: `gen_random_uuid()`]
   resource_id uuid [not null, ref: > resources.id]
-  time_range tstzrange [not null]
+  start_at timestamptz [not null]
+  end_at timestamptz [not null, note: 'CHECK (end_at > start_at)']
+  time_range tstzrange [note: 'Generated column from start_at and end_at, same as bookings']
   reason varchar(255)
   created_by uuid [not null, ref: > users.id]
   created_at timestamptz [not null, default: `now()`]
+
+  indexes {
+    (resource_id, time_range) [name: 'idx_blocked_slots_resource_time', note: 'GiST index in the migration']
+    created_by [name: 'idx_blocked_slots_created_by']
+  }
 
   Note: 'Slots the owner closes for maintenance or private events. Should priority. (US-22)'
 }
